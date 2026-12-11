@@ -8,3 +8,4 @@ updates:
     directory: /.github/actions/sha-only
     schedule:
       interval: daily
+# trigger: t4-a21-moved at 2026-12-11T12:05:01Z
