@@ -8,4 +8,4 @@ updates:
     directory: /.github/actions/sha-only
     schedule:
       interval: daily
-# trigger: t5-bd-v1.0.3 at 2026-12-11T12:07:30Z
+# trigger: t5-bd-v1.0.4 at 2026-12-11T12:09:22Z
