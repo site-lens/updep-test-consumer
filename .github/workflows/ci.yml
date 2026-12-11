@@ -5,5 +5,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: site-lens/updep-test-action@v1.0.0
-      - uses: site-lens/updep-test-action-bd@v1.0.0
+      - uses: site-lens/updep-test-action-bd@v1.0.4
       - uses: site-lens/updep-test-action@54ac5633da48a30e096a0247946548cf696b8c3f # v1.0.0
